@@ -4,4 +4,4 @@ This is a fork of the hashlips labs ERC721 collection (https://github.com/hashli
 
 This project follows the hashlips labs ERC721 collection set-up and deploy strategy for a seamless free mint to paid mint deploy. Therefore the assumption is you are familiar with the hash lips lab repo.
 
-There are minor procedure changes prior to contract deployment and post contract deployment. See "Partial Free Mint Setup" section in the (../blob/master/LICENSE)
+There are minor procedure changes prior to contract deployment and post contract deployment. See "Partial Free Mint Setup" section in the {README](../blob/master/LICENSE)
